@@ -4,6 +4,7 @@ The best way to contribute is to either fork the branch or submit an issue.
 
 image::https://i.imgur.com/opyKjyF.jpg[Fork the branch]
 
+image::https://i.imgur.com/lJJk2KN.jpg[New issue button for requesting]
 
 
 
